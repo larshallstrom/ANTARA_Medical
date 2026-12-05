@@ -43,6 +43,7 @@ h3{font-weight:400}
 
 /* Statistics */
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin:42px 0 24px;align-items:start}
+.stats.four{grid-template-columns:repeat(4,minmax(0,1fr))}
 .stat{border-top:1px solid #333;padding-top:20px;min-width:0}
 .number{display:block;font-size:clamp(40px,6.2vw,76px);line-height:1.05;letter-spacing:-.055em;position:relative;white-space:nowrap}
 .number small{position:absolute;bottom:calc(100% + 6px);left:0;font-size:10px;letter-spacing:.02em;color:#aaa}
@@ -145,6 +146,7 @@ footer{border-top:1px solid #252525;padding:36px 0}
  .number small{font-size:8px}
  .sources{font-size:9px}
  .steps,.cards,.teasers{grid-template-columns:1fr}
+ .stats.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px}
  .teaser{min-height:0;padding:26px}
  .timeline li,.awards li{grid-template-columns:1fr;gap:8px}
  .findings li{font-size:15px}
